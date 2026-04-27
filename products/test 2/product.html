@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title id="page-title">Kraven Tape Product</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kraven Tape product page">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/product.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<section class="product-page">
+    <div class="container">
+        <div class="product-layout">
+            
+            <div class="product-gallery">
+                <img id="main-product-image" src="" alt="" class="main-product-image">
+
+                <div class="thumbnail-row" id="thumbnail-row"></div>
+            </div>
+
+            <div class="product-details">
+                <h2 id="product-name">Product Name</h2>
+                <p id="product-description">Product description goes here.</p>
+
+                <p class="product-price">
+                    Price: <span id="price">$0.00</span>
+                </p>
+
+                <div id="measurement-wrap" class="product-field">
+                    <label for="measurement-input" id="measurement-label">Measurement</label>
+                    <input type="number" id="measurement-input" min="0" step="0.25" placeholder="Enter measurement">
+                    <small id="measurement-help" class="field-help"></small>
+                </div>
+
+                <div id="device-wrap" class="product-field">
+                    <label for="device-option">Device Option</label>
+                    <select id="device-option"></select>
+                </div>
+
+                <div id="band-wrap" class="product-field">
+                    <label for="band-color">Rubber Band Color</label>
+                    <select id="band-color"></select>
+                </div>
+
+                <div id="weight-wrap" class="product-field">
+                    <label for="weight-option">Weight Option</label>
+                    <select id="weight-option"></select>
+                </div>
+
+                <div id="size-wrap" class="product-field">
+                    <label for="size-option">Size</label>
+                    <select id="size-option"></select>
+                </div>
+
+                <div id="color-wrap" class="product-field">
+                    <label for="color-option">Color</label>
+                    <select id="color-option"></select>
+                </div>
+
+                <div class="order-actions">
+                    <button id="add-to-cart">Add to Cart</button>
+                    <a href="../cart.html" class="checkout-link">View Cart</a>
+                </div>
+
+                <div class="product-note">
+                    <p id="product-note-text"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="../js/header.js"></script>
+<script src="../js/products-data.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/product-page.js"></script>
+</body>
+</html>

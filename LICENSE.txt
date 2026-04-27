@@ -1,0 +1,7 @@
+Copyright (c) 2026 Kraven Tape
+
+All rights reserved.
+
+The code in this repository is provided for viewing purposes only.
+No part of this project may be copied, modified, distributed,
+or used commercially without permission.

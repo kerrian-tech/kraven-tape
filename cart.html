@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart | Kraven Tape</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your selected Kraven Tape products before checkout.">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/fleather.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<section class="hero">
+    <div class="container">
+        <h2>Your Cart</h2>
+        <p id="leftycheckout"><strong>Review your products and selected options before checkout.</strong><br>
+Kraven Tape is USA-based. For international orders, please click the "copy cart" button, then paste your cart into the <strong>Contact</strong> message box. After your email is received, a shipping quote will be emailed before payment is requested.</p>
+<p id="leftycheckout">International orders are processed through PayPal and email. USA orders may proceed directly to checkout.</p>
+    </div>
+</section>
+
+<section class="cart-page-section">
+    <div class="container">
+        <div class="cart-layout">
+            
+            <div class="cart-items-panel">
+                <div id="cart-items"></div>
+            </div>
+
+            <aside class="cart-summary-panel">
+                <h3>Order Summary</h3>
+                <p class="summary-line">
+                    <span>Items:</span>
+                    <span id="cart-count">0</span>
+                </p>
+                <p class="summary-line total-line">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </p>
+
+                <div class="cart-actions">
+                    <a href="shop.html" class="shop-button">Continue Shopping</a>
+
+                    <button id="copy-cart-button" class="secondary-button">Copy Cart for Quote</button>
+
+                    <p class="secure-checkout-note">
+                        Secure checkout powered by Stripe
+                    </p>
+                    <button id="checkout-button">Proceed to Checkout</button>                    
+                    <button id="clear-cart-button" class="secondary-button">Clear Cart</button>
+                </div>
+                <p id="checkout-message"></p>
+                <p class="cart-help-text">
+                    Cart contents are stored locally on your device until cleared.
+                </p>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<div id="footer"></div>
+<script src="js/include.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/cart-page.js"></script>
+</body>
+</html>

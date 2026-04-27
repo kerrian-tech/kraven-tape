@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coverage Simulator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f6f9;
+text-align:center;
+padding:40px;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+}
+
+.mode-toggle{
+margin:15px 0;
+}
+
+button{
+padding:8px 14px;
+margin:4px;
+border:none;
+border-radius:6px;
+background:#ddd;
+cursor:pointer;
+}
+
+button.active{
+background:#3f509d;
+color:white;
+}
+
+.diagram{
+position:relative;
+width:140px;
+height:260px;
+margin:40px auto;
+}
+
+/* glans */
+
+.glans{
+position:absolute;
+top:0;
+left:50%;
+transform:translateX(-50%);
+width:90px;
+height:70px;
+background:#e79d8f;
+border-radius:45px 45px 35px 35px;
+z-index:1;
+}
+
+/* shaft */
+
+.shaft{
+position:absolute;
+bottom:0;
+left:50%;
+transform:translateX(-50%);
+width:70px;
+height:200px;
+background:#f2c6a8;
+border-radius:35px;
+}
+
+/* foreskin */
+
+.foreskin{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+bottom:0;
+width:72px;
+height:160px;
+background:#f2c6a8;
+border-radius:36px;
+z-index:2;
+transition:transform .6s ease;
+}
+
+.slider-container{
+margin:30px 0;
+}
+
+.progress{
+width:100%;
+height:14px;
+background:#ddd;
+border-radius:6px;
+margin-top:20px;
+}
+
+.progress-bar{
+height:100%;
+width:10%;
+background:#3f509d;
+border-radius:6px;
+transition:width .4s;
+}
+
+.info{
+margin-top:30px;
+}
+
+.stage{
+font-weight:bold;
+font-size:1.2rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Coverage Simulator</h1>
+
+<div class="mode-toggle">
+
+<button id="flaccidBtn" class="active">Flaccid</button>
+<button id="erectBtn">Erect</button>
+
+</div>
+
+<div class="slider-container">
+
+<input type="range" min="1" max="10" value="1" id="ciSlider">
+
+</div>
+
+<div>CI Level: <span id="ciValue">1</span></div>
+
+<div class="diagram">
+
+<div class="glans"></div>
+<div class="shaft"></div>
+<div class="foreskin" id="foreskin"></div>
+
+</div>
+
+<div class="progress">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<div class="info">
+
+<div class="stage" id="stageTitle"></div>
+<div id="stageDescription"></div>
+
+</div>
+
+</div>
+
+<script>
+
+let mode="flaccid"
+
+const slider=document.getElementById("ciSlider")
+const ciValue=document.getElementById("ciValue")
+const foreskin=document.getElementById("foreskin")
+const progressBar=document.getElementById("progressBar")
+const stageTitle=document.getElementById("stageTitle")
+const stageDescription=document.getElementById("stageDescription")
+
+const flaccidBtn=document.getElementById("flaccidBtn")
+const erectBtn=document.getElementById("erectBtn")
+
+const stages={
+1:{title:"CI-1",desc:"No movable shaft skin."},
+2:{title:"CI-2",desc:"Slight looseness appears."},
+3:{title:"CI-3",desc:"Skin bunches behind the glans."},
+4:{title:"CI-4",desc:"Rollover begins."},
+5:{title:"CI-5",desc:"Occasional coverage."},
+6:{title:"CI-6",desc:"Intermittent coverage."},
+7:{title:"CI-7",desc:"Frequent flaccid coverage."},
+8:{title:"CI-8",desc:"Glans usually covered."},
+9:{title:"CI-9",desc:"Full coverage."},
+10:{title:"CI-10",desc:"Overhang beyond glans."}
+}
+
+function updateSimulator(ci){
+
+ciValue.textContent=ci
+
+progressBar.style.width=(ci*10)+"%"
+
+stageTitle.textContent=stages[ci].title
+stageDescription.textContent=stages[ci].desc
+
+let moveAmount
+
+if(mode==="flaccid"){
+
+moveAmount=ci*14
+
+}else{
+
+moveAmount=ci*8   // erect stretches skin so coverage reduced
+
+}
+
+foreskin.style.transform="translateX(-50%) translateY(-"+moveAmount+"px)"
+
+}
+
+slider.addEventListener("input",()=>{
+
+updateSimulator(slider.value)
+
+})
+
+flaccidBtn.onclick=()=>{
+
+mode="flaccid"
+
+flaccidBtn.classList.add("active")
+erectBtn.classList.remove("active")
+
+updateSimulator(slider.value)
+
+}
+
+erectBtn.onclick=()=>{
+
+mode="erect"
+
+erectBtn.classList.add("active")
+flaccidBtn.classList.remove("active")
+
+updateSimulator(slider.value)
+
+}
+
+updateSimulator(1)
+
+</script>
+
+</body>
+</html>

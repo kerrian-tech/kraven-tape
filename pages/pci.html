@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coverage Index | Kraven Tape</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The PCI Coverage Index helps foreskin restoration progress be measured more accurately for both growers and showers, including erect coverage milestones.">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/fleather.png">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/pci.css">
+
+    <style>
+        .mode-toggle{
+            margin:15px 0;
+        }
+
+        .mode-toggle button{
+            padding:8px 14px;
+            margin:4px;
+            border:none;
+            border-radius:6px;
+            background:#ddd;
+            cursor:pointer;
+        }
+
+        button.active{
+            background:#3f509d;
+            color:white;
+        }
+
+        .diagram{
+            position:relative;
+            width:140px;
+            height:260px;
+            margin:40px auto;
+        }
+
+        /* glans */
+        .glans{
+            position:absolute;
+            top:0;
+            left:50%;
+            transform:translateX(-50%);
+            width:90px;
+            height:70px;
+            background:#e79d8f;
+            border-radius:45px 45px 35px 35px;
+            z-index:1;
+        }
+
+        /* shaft */
+        .shaft{
+            position:absolute;
+            bottom:0;
+            left:50%;
+            transform:translateX(-50%);
+            width:70px;
+            height:200px;
+            background:#f2c6a8;
+            border-radius:35px;
+            z-index:0;
+        }
+
+        /* foreskin */
+        .foreskin{
+            position:absolute;
+            left:50%;
+            transform:translateX(-50%) translateY(0);
+            bottom:0;
+            width:72px;
+            height:160px;
+            background:#dead8c;
+            border-radius:36px;
+            z-index:2;
+            transition:
+                transform .6s ease,
+                height .6s ease,
+                border-radius .6s ease;
+        }
+
+        .slider-container{
+            margin:30px 0;
+        }
+
+        .progress{
+            width:100%;
+            height:14px;
+            background:#ddd;
+            border-radius:6px;
+            margin-top:20px;
+        }
+
+        .progress-bar{
+            height:100%;
+            width:10%;
+            background:#3f509d;
+            border-radius:6px;
+            transition:width .4s;
+        }
+
+        .info{
+            margin-top:30px;
+        }
+
+        .stage{
+            font-weight:bold;
+            font-size:1.2rem;
+        }
+
+        .tip-opening{
+            position:absolute;
+            top:8px;
+            left:50%;
+            transform:translateX(-50%);
+            width:10px;
+            height:4px;
+            background:#2b211d;
+            border-radius:999px;
+            opacity:0;
+            transition:opacity .4s ease;
+            z-index:3;
+        }
+    </style>
+</head>
+<body>
+
+<div id="header"></div>
+
+<section class="hero">
+    <div class="container">
+        <h2>PCI Coverage Index</h2>
+        <p>
+            The PCI (Precise Coverage Index) expands on the traditional Coverage Index used by foreskin restorers.
+            It separates flaccid and erect milestones so progress can be tracked more accurately for both growers
+            and showers. Many restorers experience long plateaus where flaccid coverage improves but erect coverage
+            has not yet reached its next milestone. The PCI scale helps make those transitions easier to understand.
+        </p>
+    </div>
+</section>
+
+<section class="highlight">
+<div class="container">
+
+<h2>Flaccid Coverage (CI)</h2>
+
+<p>
+The Coverage Index (CI) measures how much foreskin covers the glans while flaccid.
+Early stages focus on gaining skin mobility and glide. Later stages involve rollover
+and eventually full coverage.
+</p>
+
+<ul>
+<li><strong>CI-0</strong> – Bleeding when erect. Painful erections. Curvature that often straightens after restoring a small amount of skin.</li>
+<li><strong>CI-1</strong> – No loose skin while flaccid or erect. Shaft skin is tight like a broomstick.</li>
+<li><strong>CI-2</strong> – While flaccid there is some loose skin and wrinkles. The beginning of skin mobility and glide.</li>
+<li><strong>CI-3</strong> – While flaccid some skin touches the corona ridge. Wrinkles bundle near the corona. This is the first major hump.</li>
+<li><strong>CI-4</strong> – While flaccid some skin begins to edge over the corona. Depending on flaccid state it may retract back to CI-3.</li>
+<li><strong>CI-5</strong> – While flaccid the skin covers roughly half of the glans. Retraction becomes less common.</li>
+<li><strong>CI-6</strong> – While flaccid the skin covers about three-quarters of the glans.</li>
+<li><strong>CI-7</strong> – While flaccid the glans is completely covered but may still be visible underneath.</li>
+<li><strong>CI-8</strong> – While flaccid there is a small amount of overhang.</li>
+<li><strong>CI-9</strong> – While flaccid there is a noticeable amount of overhang.</li>
+<li><strong>CI-10</strong> – While flaccid there is substantial overhang.</li>
+</ul>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<h2>Erect Coverage (ECI)</h2>
+
+<p>
+Erect coverage is tracked separately because erection length varies dramatically
+between individuals. Growers often reach full flaccid coverage long before erect
+coverage begins. The ECI stages track this second phase of restoration.
+</p>
+
+<ul>
+<li><strong>ECI-5</strong> – A visible crease appears while erect. This marks the second hump. For growers it usually occurs around CI-8.</li>
+<li><strong>ECI-6</strong> – While erect the foreskin begins edging over the corona.</li>
+<li><strong>ECI-7</strong> – While erect the foreskin covers about half of the glans.</li>
+<li><strong>ECI-8</strong> – While erect the foreskin covers roughly three-quarters of the glans.</li>
+<li><strong>ECI-9</strong> – While erect the glans becomes fully covered.</li>
+<li><strong>ECI-10</strong> – Full erect overhang. This represents a fully restored foreskin with surplus coverage.</li>
+</ul>
+
+</div>
+</section>
+
+<section class="highlight">
+<div class="container">
+
+<h2>The Two Humps of Restoration</h2>
+
+<p>Most restorers encounter two major plateaus during progress.</p>
+
+<p>
+<strong>The first hump</strong> occurs around CI-3. Skin begins to gather near the corona
+but does not yet roll over it consistently. This stage can take time because the
+shaft skin must lengthen enough to allow natural rollover.
+</p>
+
+<p>
+<strong>The second hump</strong> occurs when erect coverage begins. Even after reaching
+CI-7 or CI-8 while flaccid, erections may still retract the skin completely.
+Eventually a crease forms during erection, signaling the beginning of erect coverage progress.
+</p>
+
+<p>
+Understanding these two transition stages helps restorers stay patient and
+recognize that progress is still occurring even during long plateaus.
+</p>
+
+</div>
+</section>
+
+<div class="container">
+
+    <h1>Coverage Simulator</h1>
+
+    <div class="mode-toggle">
+        <button id="flaccidBtn" class="active">Flaccid</button>
+        <button id="erectBtn">Erect</button>
+    </div>
+
+    <div class="slider-container">
+        <input type="range" min="1" max="10" value="1" id="ciSlider">
+    </div>
+
+    <div><span id="modeLabel">CI</span> Level: <span id="ciValue">1</span></div>
+
+    <div class="diagram">
+        <div class="glans"></div>
+        <div class="shaft"></div>
+        <div class="foreskin" id="foreskin">
+            <div class="tip-opening" id="tipOpening"></div>
+        </div>
+    </div>
+
+    <div class="progress">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="info">
+        <div class="stage" id="stageTitle"></div>
+        <div id="stageDescription"></div>
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+<script src="../js/main.js"></script>
+<script>
+    let mode = "flaccid";
+
+    const slider = document.getElementById("ciSlider");
+    const ciValue = document.getElementById("ciValue");
+    const foreskin = document.getElementById("foreskin");
+    const progressBar = document.getElementById("progressBar");
+    const stageTitle = document.getElementById("stageTitle");
+    const stageDescription = document.getElementById("stageDescription");
+    const modeLabel = document.getElementById("modeLabel");
+
+    const flaccidBtn = document.getElementById("flaccidBtn");
+    const erectBtn = document.getElementById("erectBtn");
+
+    const flaccidStages = {
+        1: { title: "CI-1", desc: "No movable shaft skin." },
+        2: { title: "CI-2", desc: "Slight looseness appears." },
+        3: { title: "CI-3", desc: "Skin bunches behind the glans at the sulcus. The first hump." },
+        4: { title: "CI-4", desc: "Rollover begins." },
+        5: { title: "CI-5", desc: "A little over half the glans is covered while flaccid." },
+        6: { title: "CI-6", desc: "Coverage reaches roughly three-quarters of the glans." },
+        7: { title: "CI-7", desc: "The glans is usually covered while flaccid." },
+        8: { title: "CI-8", desc: "A small amount of overhang may begin." },
+        9: { title: "CI-9", desc: "Noticeable overhang develops." },
+        10: { title: "CI-10", desc: "Substantial flaccid overhang." }
+    };
+
+    const erectStages = {
+        1: { title: "ECI-1", desc: "No erect coverage. Zero slack skin mobility, very tight." },
+        2: { title: "ECI-2", desc: "Erect length may grow longer, still tight, may start noticing some loosening." },
+        3: { title: "ECI-3", desc: "More mobile skin appears during erection, slight wrinkling." },
+        4: { title: "ECI-4", desc: "Ability to easily ejaculate without skin friction, more wrinkling behind sulcus." },
+        5: { title: "ECI-5", desc: "A visible crease forms near the sulcus. This marks the second hump." },
+        6: { title: "ECI-6", desc: "The foreskin begins edging over the corona. May retract back at times." },
+        7: { title: "ECI-7", desc: "Up to half of the glans may be covered. Erect coverage stays put over the corona." },
+        8: { title: "ECI-8", desc: "Roughly three-quarters erect coverage." },
+        9: { title: "ECI-9", desc: "The glans becomes fully covered while erect." },
+        10: { title: "ECI-10", desc: "Full erect overhang develops. 🎉" }
+    };
+
+    // ***Non-linear movement maps
+    const flaccidMap = [
+        0,
+        2,    // 1
+        2,    // 2
+        2,    // 3
+        2,    // 4
+        2,   // 5
+        2,   // 6
+        2,   // 7
+        2,   // 8
+        2,   // 9
+        2    // 10
+    ];
+
+    const erectMap = [
+        0,
+        2,    // 1
+        2,    // 2
+        2,    // 3
+        2,    // 4
+        2,   // 5
+        2,   // 6
+        2,   // 7
+        2,   // 8
+        2,   // 9
+        2    // 10
+    ];
+
+    // ***Higher stages can look more natural with extra length
+    const flaccidHeightMap = [
+        0,
+        150,   //1
+        170,   //2
+        190,   //3
+        210,   //4
+        230,  //5
+        250,  //6
+        265,  //7
+        285,  //8
+        300,  //9
+        320   //10
+    ];
+
+    const erectHeightMap = [
+        0,
+        140,   //1
+        152,   //2
+        164,   //3
+        176,   //4
+        190,  //5
+        210,  //6
+        225,  //7
+        240,  //8
+        260,  //9
+        280   //10
+    ];
+
+    const glans = document.querySelector(".glans");
+
+    const glansVisibleColor = "#e79d8f";
+    const skinColor = "#dead8c";
+
+    const tipOpening = document.getElementById("tipOpening");
+
+    function updateSimulator(ci) {
+        ci = Number(ci);
+        ciValue.textContent = ci;
+        progressBar.style.width = (ci * 10) + "%";
+
+        let moveAmount;
+        let skinHeight;
+        let stageData;
+
+        if (mode === "flaccid") {
+            moveAmount = flaccidMap[ci];
+            skinHeight = flaccidHeightMap[ci];
+            stageData = flaccidStages[ci];
+            modeLabel.textContent = "CI";
+        } else {
+            moveAmount = erectMap[ci];
+            skinHeight = erectHeightMap[ci];
+            stageData = erectStages[ci];
+            modeLabel.textContent = "ECI";
+        }
+
+        stageTitle.textContent = stageData.title;
+        stageDescription.textContent = stageData.desc;
+
+        foreskin.style.height = skinHeight + "px";
+        foreskin.style.transform = `translateX(-50%) translateY(-${moveAmount}px)`;
+
+        // Slight shaping changes help higher stages look less like a simple tube
+        if (ci >= 8) {
+            foreskin.style.borderRadius = "36px 36px 42px 42px";
+        } else if (ci >= 4) {
+            foreskin.style.borderRadius = "36px";
+        } else {
+            foreskin.style.borderRadius = "34px";
+        }
+
+         // Hide glans color at full coverage stages
+        if (mode === "flaccid" && ci >= 7) {
+            glans.style.background = skinColor;
+        } else if (mode === "erect" && ci >= 9) {
+            glans.style.background = skinColor;
+        } else {
+            glans.style.background = glansVisibleColor;
+        }
+    }
+
+    slider.addEventListener("input", () => {
+        updateSimulator(slider.value);
+    });
+
+    flaccidBtn.onclick = () => {
+        mode = "flaccid";
+        flaccidBtn.classList.add("active");
+        erectBtn.classList.remove("active");
+        updateSimulator(slider.value);
+    };
+
+    erectBtn.onclick = () => {
+        mode = "erect";
+        erectBtn.classList.add("active");
+        flaccidBtn.classList.remove("active");
+        updateSimulator(slider.value);
+    };
+
+    updateSimulator(1);
+</script>
+</body>
+</html>

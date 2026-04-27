@@ -1,0 +1,23 @@
+{
+  "name": "kraven",
+  "version": "1.0.0",
+  "description": "Source code for the Kraven Tape website and product pages.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kerrian-tech/kraventape.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kerrian-tech/kraventape/issues"
+  },
+  "homepage": "https://github.com/kerrian-tech/kraventape#readme",
+  "dependencies": {
+    "stripe": "^20.4.1"
+  }
+}

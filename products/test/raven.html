@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Raven</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/product.css">
+
+</head>
+<body>
+    <div id="header"></div>
+
+    <main class="container">
+        <section id="overview">
+            <h2>Overview</h2>
+            <p>
+                The Raven is designed anyone curious about advance T-tape techniques. It’s simple, safe, and now includes several upgrades to make experimentation easier and more comfortable.
+            </p>
+        </section>
+
+        <div class="slider">
+    <div class="slides">
+        <img src="../images/smallrav.jpg" class="slide active">
+        <img src="../images/jev.jpg" class="slide">
+        <img src="../images/feath.jpg" class="slide">
+    </div>
+
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+</div>
+
+        <section id="features">
+            <h2>Upgraded Features</h2>
+            <ul>
+                <li>Improved adhesive quality for better grip without irritation</li>
+                <li>Color-coded strips to help identify inner vs. outer skin placement</li>
+                <li>Extra-length strips for experimenting with different tension setups</li>
+                <li>Compact, reusable packaging for easy storage</li>
+            </ul>
+        </section>
+
+        <section id="instructions">
+            <h2>How to Use</h2>
+            <p>
+                The kit allows you to safely explore T-tape application and tension techniques without committing to advanced devices. For detailed instructions, refer to our <a href="checkout.html">T-Tape Guides</a>.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Interested?</h2>
+            <p>
+                This kit is available for those who want to try T-tape techniques firsthand. 
+                <strong>Email me</strong> at <a href="mailto:youremail@example.com">youremail@example.com</a> for more information or to request a kit.
+            </p>
+        </section>
+
+       
+
+       <section id="order">
+<h2>Order Your Raven</h2>
+
+<div class="order-box">
+
+<label for="ttape-length">T-tape Fastening Area Length (cm)</label>
+<input type="text" id="ttape-length" inputmode="decimal" placeholder="Example: 12">
+
+<label for="weight-option">Weight Option</label>
+<select id="weight-option">
+<option value="washers">Washers</option>
+<option value="ozone">O-zone</option>
+</select>
+
+<label for="band-color">Rubber Band Color</label>
+<select id="band-color">
+<option value="red">Red</option>
+<option value="tan">Tan</option>
+<option value="black">Latex Free (Black)</option>
+</select>
+
+<div class="price-display">
+    Total: $<span id="price">40.00</span>
+</div>
+
+<div class="order-actions">
+    <button id="add-to-cart" type="button">Add To Cart</button>
+    <a href="/products/checkout.html" id="checkout-link" class="checkout-link">Checkout</a>
+</div>
+
+</div>
+</section>
+
+    </main>
+
+    <div id="footer"></div>
+    
+    <script src="../js/include.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/product.js"></script>
+    <script src="../js/raven-product.js"></script>
+</body>
+</html>

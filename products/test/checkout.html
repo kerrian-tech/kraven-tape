@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Kraven Tape</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/product.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+    <div id="header"></div>
+
+    <main class="container">
+        <section id="checkout-overview">
+            <h2>Checkout</h2>
+            <p>
+                Review your order below. Your custom options are saved in your cart until you remove them.
+            </p>
+        </section>
+
+        <section id="checkout-box" class="checkout-box">
+            <div id="cart-items" class="cart-items"></div>
+
+            <div class="note-box">
+                <label for="seller-note">Note to Seller</label>
+                <textarea
+                    id="seller-note"
+                    rows="5"
+                    placeholder="Add one note for your order here..."
+                ></textarea>
+            </div>
+
+            <div class="checkout-summary">
+                <div class="summary-row">
+                    <span>Total</span>
+                    <strong>$<span id="cart-total">0.00</span></strong>
+                </div>
+
+                <button id="checkout-button" class="checkout-button">
+                    Continue to Payment
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="../js/include.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/checkout.js"></script>
+</body>
+</html>

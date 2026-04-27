@@ -1,0 +1,112 @@
+/* ------------------------- */
+/* About Page Layout */
+/* ------------------------- */
+
+.about-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+.about-section {
+    margin-bottom: 3rem;
+}
+
+/* Split Layout */
+
+.about-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+/* Text */
+
+.about-text {
+    max-width: 520px;
+}
+
+.about-text h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #222;
+    padding-bottom: 0.3rem;
+}
+
+/* Reverse Layout */
+
+.about-split.reverse .about-images {
+    order: 2;
+}
+
+.about-split.reverse .about-text {
+    order: 1;
+}
+
+/* Final Section */
+
+.final-section {
+    background-color: #e9eef5;
+    padding: 1.5rem;
+    border-top: 3px solid #222;
+    border-bottom: 3px solid #222;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .about-split {
+        grid-template-columns: 1fr;
+    }
+
+    .about-images {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-images {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.about-slideshow {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide-prev,
+.slide-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.slide-prev {
+    left: 10px;
+}
+
+.slide-next {
+    right: 10px;
+}

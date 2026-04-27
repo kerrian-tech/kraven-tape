@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Kraven Tape</title>
+  <meta name="description" content="Contact Kraven Tape for product questions, sizing help, device compatibility, and international order requests.">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/fleather.png">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/contact.css">
+  <link rel="preload" as="image" href="/images/raven/banneraven.webp">
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+  <div id="header"></div>
+  <!-- Banner under the header -->
+<div class="banner-container">
+  <img src="../images/raven/banneraven.webp" alt="Raven Banner" class="banner" fetchpriority="high">
+</div>
+
+<main class="contact-page">
+<!-- Intro -->
+<section class="hero">
+<div class="container">
+
+<h2>Contact Kraven Tape</h2>
+
+<p>
+Kraven Tape is an independent project focused on T-Tape foreskin restoration methods, educational guidance, and compatible accessories.
+</p>
+
+<p>
+Use this page for product questions, sizing help, custom requests, restoration questions, or international orders.
+</p>
+
+</div>
+</section>
+
+<section class="contact-section">
+  <div class="container">
+    <h2>Questions, Custom Sizing, and International Orders</h2>
+
+    <p>
+      Most standard orders can be placed directly through the shop using Stripe checkout.
+    </p>
+
+    <p>
+      If you need help with compatibility, sizing, custom requests, or international ordering, send a message below. International payments may be handled separately through PayPal once details are confirmed.
+    </p>
+
+    <p>
+      Including a few details about your current setup helps make sizing and compatibility much easier to confirm.
+    </p>
+  </div>
+</section>
+
+<section class="highlight">
+  <div class="container">
+    <h2>The Kraven Approach</h2>
+
+    <p>
+      Kraven Tape emphasizes practical T-Tape restoration methods built around consistency, balanced tension, and long-term skin health.
+    </p>
+
+    <p>
+      Restoration is a gradual process. In most cases, moderate and repeatable tension is more sustainable than aggressive routines that are difficult to maintain.
+    </p>
+
+    <p>
+      The goal is to make restoration more understandable, more repeatable, and easier to adapt to different tape widths, inflation methods, and accessory setups.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Helpful Details to Include</h2>
+
+    <p>
+      When sending a message, it helps to include your tape width, current setup, what you are trying to achieve, and whether your question is about compatibility, sizing, or ordering.
+    </p>
+
+    <p>
+      If you are asking about a custom or international order, a short description of your location and preferred setup can also help speed things up.
+    </p>
+  </div>
+</section>
+
+
+</section>
+
+    <section class="contact-section">
+  <div class="container">
+    <div class="contact-card">
+      <h2>Send a Message</h2>
+      <p>
+        Standard shop orders are available through Stripe checkout. Use this form for support questions, sizing help, custom requests, or international PayPal orders.
+      </p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row honeypot" aria-hidden="true">
+          <label for="bot-field">Leave this blank</label>
+          <input
+            id="bot-field"
+            name="bot-field"
+            type="text"
+            tabindex="-1"
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="name">Your Name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            minlength="2"
+            placeholder="Your name"
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email Address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            placeholder="you@example.com"
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="inquiry-type">Inquiry Type</label>
+          <select id="inquiry-type" name="inquiry-type" required>
+            <option value="">Select one</option>
+            <option value="general">General Question</option>
+            <option value="product-compatibility">Product Compatibility</option>
+            <option value="sizing">Sizing Help</option>
+            <option value="custom-request">Custom Request</option>
+            <option value="international-order">International Order</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="tape-width">Tape Width (optional)</label>
+          <input
+            id="tape-width"
+            name="tape-width"
+            type="text"
+            placeholder="Example: 2 inch"
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="device-type">Current Setup (optional)</label>
+          <input
+            id="device-type"
+            name="device-type"
+            type="text"
+            placeholder="Example: inflation setup or gripper device"
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="7"
+            required
+            minlength="20"
+            maxlength="2000"
+            placeholder="Tell me about your setup, question, sizing needs, or order request."
+          ></textarea>
+        </div>
+
+            <div class="form-row">
+              <div
+                class="cf-turnstile"
+                data-sitekey="0x4AAAAAACt_XE-IQ1zPUAF1">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <button type="submit" id="contact-submit-btn">Send Message</button>
+            </div>
+
+            <p id="contact-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <input type="text" name="inquiry-type">
+  <input type="text" name="tape-width">
+  <input type="text" name="device-type">
+  <textarea name="message"></textarea>
+  <input type="text" name="bot-field">
+</form>
+
+  <div id="footer"></div>
+
+  <script src="../js/include.js"></script>
+  <script src="../js/contact.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

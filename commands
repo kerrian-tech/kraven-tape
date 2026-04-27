@@ -1,0 +1,21 @@
+git add .
+git commit -m "comment"
+git push origin main
+
+python3 -m http.server 8000
+
+Module is basically: flexible arrangement using interchanging parts.
+
+
+Sublime Bookmarks:
+Ctrl + F
+highlight word
+Ctrl + F2
+Then F2 cycles through your bookmarks
+
+
+Okay next we need the description for the Indexed Extension Tubes. 
+
+
+black #1c1a18
+white #eeeada

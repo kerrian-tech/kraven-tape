@@ -1,0 +1,20 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Hesperia",
+			"country": {
+				"code": "US",
+				"name": "United States"
+			},
+			"subdivision": {
+				"code": "CA",
+				"name": "California"
+			},
+			"timezone": "America/Los_Angeles",
+			"latitude": 34.4179,
+			"longitude": -117.3064,
+			"postalCode": "92345"
+		},
+		"timestamp": 1773537816152
+	}
+}

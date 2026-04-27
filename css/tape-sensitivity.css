@@ -1,0 +1,31 @@
+.hero h1 {
+    margin-bottom: 1rem;
+}
+
+.tip-box {
+    background: #ffffff;
+    border: 1px solid #999;
+    border-left: 4px solid #3f509d;
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+    margin-top: 1.2rem;
+}
+
+.tip-box h3 {
+    margin-top: 0;
+    margin-bottom: 0.7rem;
+    color: #3f509d;
+    font-size: 1.05rem;
+}
+
+.info-note {
+    margin-top: 2rem;
+    padding: 1rem 1.1rem;
+    background: #f5f5f5;
+    border: 1px solid #999;
+    border-radius: 8px;
+}
+
+.info-note p {
+    margin-bottom: 0;
+}
